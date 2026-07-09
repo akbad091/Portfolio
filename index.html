@@ -1,156 +1,119 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
-
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Hassan Akbad — Full-Stack Web Developer</title>
-  <meta name="description"
-    content="Hassan Akbad — Full-Stack Web Development student in Agadir, Morocco. Building with JavaScript, Node.js and modern front-end tools." />
-  <link rel="icon"
-    href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>👨‍💻</text></svg>" />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link
-    href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Inter:wght@400;500;600;700;800&display=swap"
-    rel="stylesheet" />
-  <link rel="stylesheet" href="css/style.css" />
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Hassan Akbad — Full-Stack Web Developer</title>
+<meta name="description" content="Hassan Akbad — Full-Stack Web Development student in Agadir, Morocco. Building with JavaScript, Node.js and modern front-end tools.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>👨‍💻</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
 </head>
-
 <body>
-  <div class="editor" id="editor">
-    <!-- Title bar -->
-    <header class="titlebar">
-      <div class="titlebar-left">
-        <span class="dot dot-red"></span><span class="dot dot-yellow"></span><span class="dot dot-green"></span>
+
+<div class="editor" id="editor">
+
+  <!-- Title bar -->
+  <header class="titlebar">
+    <div class="titlebar-left">
+      <span class="dot dot-red"></span><span class="dot dot-yellow"></span><span class="dot dot-green"></span>
+    </div>
+    <div class="titlebar-title">hassan-akbad — portfolio</div>
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle file explorer" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </header>
+
+  <div class="editor-body">
+
+    <!-- Sidebar / Explorer -->
+    <nav class="sidebar" id="sidebar" aria-label="Section navigation">
+      <div class="sidebar-heading">Explorer</div>
+      <div class="tree-root">
+        <div class="tree-folder">
+          <span class="tree-caret">▾</span> hassan-akbad
+        </div>
+        <ul class="tree-list">
+          <li><a href="#about" class="tree-item" data-tab="about"><span class="file-icon js">JS</span>about.js</a></li>
+          <li class="tree-folder-item">
+            <span class="tree-caret">▾</span><span class="folder-icon">📁</span> projects
+            <ul class="tree-list nested">
+              <li><a href="#projects" class="tree-item" data-tab="omnifood"><span class="file-icon js">JS</span>omnifood.js</a></li>
+              <li><a href="#projects" class="tree-item" data-tab="etutor"><span class="file-icon js">JS</span>etutor.js</a></li>
+              <li><a href="#projects" class="tree-item" data-tab="quizapp"><span class="file-icon js">JS</span>quizapp.js</a></li>
+              <li><a href="#projects" class="tree-item" data-tab="taskflow"><span class="file-icon js">JS</span>taskflow.js</a></li>
+              <li><a href="#projects" class="tree-item" data-tab="codearena"><span class="file-icon js">JS</span>codearena.js</a></li>
+            </ul>
+          </li>
+          <li><a href="#skills" class="tree-item" data-tab="skills"><span class="file-icon json">{ }</span>skills.json</a></li>
+          <li><a href="#contact" class="tree-item" data-tab="contact"><span class="file-icon md">MD</span>contact.md</a></li>
+        </ul>
       </div>
-      <div class="titlebar-title">hassan-akbad — portfolio</div>
-      <button class="menu-toggle" id="menuToggle" aria-label="Toggle file explorer" aria-expanded="false">
-        <span></span><span></span><span></span>
-      </button>
-    </header>
 
-    <div class="editor-body">
-      <!-- Sidebar / Explorer -->
-      <nav class="sidebar" id="sidebar" aria-label="Section navigation">
-        <div class="sidebar-heading">Explorer</div>
-        <div class="tree-root">
-          <div class="tree-folder">
-            <span class="tree-caret">▾</span> hassan-akbad
-          </div>
-          <ul class="tree-list">
-            <li>
-              <a href="#about" class="tree-item" data-tab="about"><span class="file-icon js">JS</span>about.js</a>
-            </li>
-            <li class="tree-folder-item">
-              <span class="tree-caret">▾</span><span class="folder-icon">📁</span> projects
-              <ul class="tree-list nested">
-                <li>
-                  <a href="#projects" class="tree-item" data-tab="omnifood"><span
-                      class="file-icon js">JS</span>omnifood.js</a>
-                </li>
-                <li>
-                  <a href="#projects" class="tree-item" data-tab="etutor"><span
-                      class="file-icon js">JS</span>etutor.js</a>
-                </li>
-                <li>
-                  <a href="#projects" class="tree-item" data-tab="quizapp"><span
-                      class="file-icon js">JS</span>quizapp.js</a>
-                </li>
-                <li>
-                  <a href="#projects" class="tree-item" data-tab="taskflow"><span
-                      class="file-icon js">JS</span>taskflow.js</a>
-                </li>
-                <li>
-                  <a href="#projects" class="tree-item" data-tab="codearena"><span
-                      class="file-icon js">JS</span>codearena.js</a>
-                </li>
-              </ul>
-            </li>
-            <li>
-              <a href="#skills" class="tree-item" data-tab="skills"><span class="file-icon json">{
-                  }</span>skills.json</a>
-            </li>
-            <li>
-              <a href="#contact" class="tree-item" data-tab="contact"><span class="file-icon md">MD</span>contact.md</a>
-            </li>
-          </ul>
-        </div>
+      <div class="sidebar-footer">
+        <a href="https://github.com/akbad091" target="_blank" rel="noopener" class="sidebar-link">
+          <svg viewBox="0 0 16 16" width="16" height="16" fill="currentColor"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg>
+          <span>akbad091</span>
+        </a>
+      </div>
+    </nav>
+    <div class="sidebar-backdrop" id="sidebarBackdrop"></div>
 
-        <div class="sidebar-footer">
-          <a href="https://github.com/akbad091" target="_blank" rel="noopener" class="sidebar-link">
-            <svg viewBox="0 0 16 16" width="16" height="16" fill="currentColor">
-              <path
-                d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8z" />
-            </svg>
-            <span>akbad091</span>
-          </a>
-        </div>
-      </nav>
-      <div class="sidebar-backdrop" id="sidebarBackdrop"></div>
+    <!-- Main pane -->
+    <div class="pane">
 
-      <!-- Main pane -->
-      <div class="pane">
-        <!-- Tabs -->
-        <div class="tabs" id="tabs" role="tablist" aria-label="Open files">
-          <button class="tab active" data-target="about" role="tab" aria-selected="true">
-            <span class="file-icon js">JS</span>about.js
-          </button>
-          <button class="tab" data-target="omnifood" role="tab" aria-selected="false">
-            <span class="file-icon js">JS</span>omnifood.js
-          </button>
-          <button class="tab" data-target="etutor" role="tab" aria-selected="false">
-            <span class="file-icon js">JS</span>etutor.js
-          </button>
-          <button class="tab" data-target="quizapp" role="tab" aria-selected="false">
-            <span class="file-icon js">JS</span>quizapp.js
-          </button>
-          <button class="tab" data-target="taskflow" role="tab" aria-selected="false">
-            <span class="file-icon js">JS</span>taskflow.js
-          </button>
-          <button class="tab" data-target="codearena" role="tab" aria-selected="false">
-            <span class="file-icon js">JS</span>codearena.js
-          </button>
-          <button class="tab" data-target="skills" role="tab" aria-selected="false">
-            <span class="file-icon json">{ }</span>skills.json
-          </button>
-          <button class="tab" data-target="contact" role="tab" aria-selected="false">
-            <span class="file-icon md">MD</span>contact.md
-          </button>
-        </div>
+      <!-- Tabs -->
+      <div class="tabs" id="tabs" role="tablist" aria-label="Open files">
+        <button class="tab active" data-target="about" role="tab" aria-selected="true">
+          <span class="file-icon js">JS</span>about.js
+        </button>
+        <button class="tab" data-target="omnifood" role="tab" aria-selected="false">
+          <span class="file-icon js">JS</span>omnifood.js
+        </button>
+        <button class="tab" data-target="etutor" role="tab" aria-selected="false">
+          <span class="file-icon js">JS</span>etutor.js
+        </button>
+        <button class="tab" data-target="quizapp" role="tab" aria-selected="false">
+          <span class="file-icon js">JS</span>quizapp.js
+        </button>
+        <button class="tab" data-target="taskflow" role="tab" aria-selected="false">
+          <span class="file-icon js">JS</span>taskflow.js
+        </button>
+        <button class="tab" data-target="codearena" role="tab" aria-selected="false">
+          <span class="file-icon js">JS</span>codearena.js
+        </button>
+        <button class="tab" data-target="skills" role="tab" aria-selected="false">
+          <span class="file-icon json">{ }</span>skills.json
+        </button>
+        <button class="tab" data-target="contact" role="tab" aria-selected="false">
+          <span class="file-icon md">MD</span>contact.md
+        </button>
+      </div>
 
-        <div class="breadcrumbs">
-          <span id="breadcrumbPath">hassan-akbad &gt; about.js</span>
-        </div>
+      <div class="breadcrumbs"><span id="breadcrumbPath">hassan-akbad &gt; about.js</span></div>
 
-        <!-- Scrollable content -->
-        <main class="content" id="content">
-          <!-- HERO / about.js -->
-          <section id="about" class="section code-block" data-section="about">
-            <div class="hero">
-              <p class="eyebrow">
-                <span class="blink">●</span> available for summer internship —
-                2026
-              </p>
-              <h1 class="hero-name">
-                Hassan Akbad<span class="cursor">_</span>
-              </h1>
-              <p class="hero-role" id="typedRole"></p>
-              <p class="hero-desc">
-                First-year <strong>Full-Stack Web Development</strong> student
-                at eWA Digital School, Agadir — I build full-stack apps end to
-                end: UI in Figma, front end in HTML/JS, back end in Node.js.
-              </p>
-              <div class="hero-actions">
-                <a href="#contact" class="btn btn-primary" data-tab-link="contact">Get in touch</a>
-                <a href="#projects" class="btn btn-ghost" data-tab-link="omnifood">View projects</a>
-                <a href="assets/Hassan_Akbad_CV.pdf" class="btn btn-ghost" download>Download CV ↓</a>
-              </div>
+      <!-- Scrollable content -->
+      <main class="content" id="content">
+
+        <!-- HERO / about.js -->
+        <section id="about" class="section code-block" data-section="about">
+          <div class="hero">
+            <p class="eyebrow"><span class="blink">●</span> available for summer internship — 2026</p>
+            <h1 class="hero-name">Hassan Akbad<span class="cursor">_</span></h1>
+            <p class="hero-role" id="typedRole"></p>
+            <p class="hero-desc">First-year <strong>Full-Stack Web Development</strong> student at eWA Digital School, Agadir — I build full-stack apps end to end: UI in Figma, front end in HTML/JS, back end in Node.js.</p>
+            <div class="hero-actions">
+              <a href="#contact" class="btn btn-primary" data-tab-link="contact">Get in touch</a>
+              <a href="#projects" class="btn btn-ghost" data-tab-link="omnifood">View projects</a>
+              <a href="assets/Hassan_Akbad_CV.pdf" class="btn btn-ghost" download>Download CV ↓</a>
             </div>
+          </div>
 
-            <div class="code-window">
-              <div class="code-lines">
-                <pre><code><span class="ln">1</span><span class="cm">// about.js</span>
+          <div class="code-window">
+            <div class="code-lines">
+<pre><code><span class="ln">1</span><span class="cm">// about.js</span>
 <span class="ln">2</span><span class="kw">const</span> <span class="var">hassan</span> = {
 <span class="ln">3</span>  <span class="prop">role</span>: <span class="str">"Full-Stack Web Dev Student"</span>,
 <span class="ln">4</span>  <span class="prop">school</span>: <span class="str">"eWA Digital School, Agadir"</span>,
@@ -162,342 +125,228 @@
 <span class="ln">10</span>};
 <span class="ln">11</span>
 <span class="ln">12</span><span class="kw">export default</span> <span class="var">hassan</span>;</code></pre>
+            </div>
+          </div>
+
+          <div class="about-grid">
+            <div class="about-card">
+              <span class="about-icon">🚀</span>
+              <h3>Shipped, not just built</h3>
+              <p>Five projects, three of them live right now — from solo front-end builds on GitHub Pages to TaskFlow and CodeArena, full-stack apps with their own Node.js/Express backends.</p>
+            </div>
+            <div class="about-card">
+              <span class="about-icon">🤝</span>
+              <h3>Team-first</h3>
+              <p>I work inside a 4-person student team, splitting frontend, backend and coordination — and I use Git to keep it all in sync.</p>
+            </div>
+            <div class="about-card">
+              <span class="about-icon">🎨</span>
+              <h3>Design-aware</h3>
+              <p>I turn Figma mockups into responsive interfaces myself, so what ships matches what was designed.</p>
+            </div>
+          </div>
+        </section>
+
+        <!-- PROJECTS -->
+        <section id="projects" class="section" data-section="projects">
+          <h2 class="section-title"><span class="section-num">01</span> Projects</h2>
+          <p class="section-sub">Two full-stack apps built this year — both Node.js/Express on the backend, vanilla JS on the front.</p>
+
+          <article class="project-card" id="omnifood-card">
+            <div class="project-head">
+              <span class="file-icon js lg">JS</span>
+              <div>
+                <h3>Omnifood</h3>
+                <p class="project-tagline">Responsive food-subscription landing page</p>
               </div>
+              <span class="project-status">deployed</span>
+            </div>
+            <p class="project-desc">A multi-section marketing landing page — hero, meals, pricing, testimonials — built to practice responsive layout and cross-browser CSS from a real design brief.</p>
+            <ul class="project-features">
+              <li>Fully responsive, mobile-first layout across breakpoints</li>
+              <li>Custom icon set and vendor-prefixed styles matched pixel-for-pixel to the brief</li>
+            </ul>
+            <div class="chip-row">
+              <span class="chip">HTML5</span><span class="chip">CSS3</span><span class="chip">Sass/Less</span><span class="chip">Python</span>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com/akbad091/Omnifood" target="_blank" rel="noopener" class="link-btn">Code on GitHub →</a>
+              <a href="https://akbad091.github.io/Omnifood/" target="_blank" rel="noopener" class="link-btn">Live demo →</a>
+            </div>
+          </article>
+
+          <article class="project-card" id="etutor-card">
+            <div class="project-head">
+              <span class="file-icon js lg">JS</span>
+              <div>
+                <h3>E-Tutor</h3>
+                <p class="project-tagline">E-learning platform UI</p>
+              </div>
+              <span class="project-status">deployed</span>
+            </div>
+            <p class="project-desc">A four-page responsive e-learning site — home, about, course categories, and contact — plus a dedicated gift-course flow.</p>
+            <ul class="project-features">
+              <li>Four connected pages with a consistent design system</li>
+              <li>Page-to-page interactions handled with vanilla JavaScript</li>
+            </ul>
+            <div class="chip-row">
+              <span class="chip">HTML5</span><span class="chip">CSS3</span><span class="chip">JavaScript</span>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com/akbad091/E-tutor" target="_blank" rel="noopener" class="link-btn">Code on GitHub →</a>
+              <a href="https://akbad091.github.io/E-tutor/" target="_blank" rel="noopener" class="link-btn">Live demo →</a>
+            </div>
+          </article>
+
+          <article class="project-card" id="quizapp-card">
+            <div class="project-head">
+              <span class="file-icon js lg">JS</span>
+              <div>
+                <h3>Quiz App</h3>
+                <p class="project-tagline">Single-page vanilla JS quiz</p>
+              </div>
+              <span class="project-status">deployed</span>
+            </div>
+            <p class="project-desc">A single-page quiz app with question flow, scoring logic and an interactive UI — no backend, pure JavaScript.</p>
+            <ul class="project-features">
+              <li>Dynamic question flow and score tracking</li>
+              <li>Built entirely with vanilla JavaScript, no frameworks</li>
+            </ul>
+            <div class="chip-row">
+              <span class="chip">HTML5</span><span class="chip">JavaScript</span>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com/akbad091/Quiz_app" target="_blank" rel="noopener" class="link-btn">Code on GitHub →</a>
+              <a href="https://akbad091.github.io/Quiz_app/" target="_blank" rel="noopener" class="link-btn">Live demo →</a>
+            </div>
+          </article>
+
+          <article class="project-card" id="taskflow-card">
+            <div class="project-head">
+              <span class="file-icon js lg">JS</span>
+              <div>
+                <h3>TaskFlow</h3>
+                <p class="project-tagline">Task &amp; team management for student projects</p>
+              </div>
+              <span class="project-status">deployed</span>
+            </div>
+            <p class="project-desc">A Kanban-style tool to organize tasks, assign teammates and track project progress — built to manage my own team's workflow. Started on a JSON file store, now migrating to PostgreSQL for persistence.</p>
+            <ul class="project-features">
+              <li>Kanban board with modals for task creation/editing</li>
+              <li>Team members panel with task assignment by name</li>
+              <li>Projects CRUD API with a Node.js/Express backend</li>
+            </ul>
+            <div class="chip-row">
+              <span class="chip">HTML</span><span class="chip">Tailwind CSS</span><span class="chip">JavaScript</span><span class="chip">Node.js</span><span class="chip">Figma</span>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com/hfdkr/Task_Flow" target="_blank" rel="noopener" class="link-btn">Code on GitHub →</a>
+              <span class="link-btn disabled" title="live link once deployed">Live demo — coming soon</span>
+            </div>
+          </article>
+
+          <article class="project-card" id="codearena-card">
+            <div class="project-head">
+              <span class="file-icon js lg">JS</span>
+              <div>
+                <h3>CodeArena</h3>
+                <p class="project-tagline">Quiz platform to test coding knowledge</p>
+              </div>
+              <span class="project-status">in progress</span>
+            </div>
+            <p class="project-desc">A quiz app covering HTML, CSS, JavaScript and Python, with authentication and a live leaderboard that tracks personal best scores per category and difficulty.</p>
+            <ul class="project-features">
+              <li>Register / login / forgot-password flow with bcrypt + JWT</li>
+              <li>Leaderboard with upsert logic by user, category and difficulty</li>
+              <li>10 easy + 10 medium questions per category, JSON-backed database</li>
+            </ul>
+            <div class="chip-row">
+              <span class="chip">HTML</span><span class="chip">CSS</span><span class="chip">JavaScript</span><span class="chip">Node.js</span><span class="chip">Figma</span>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com/hfdkr/CODE-ARENA1" target="_blank" rel="noopener" class="link-btn">Code on GitHub →</a>
+              <span class="link-btn disabled" title="live link once deployed">Live demo — coming soon</span>
+            </div>
+          </article>
+        </section>
+
+        <!-- SKILLS -->
+        <section id="skills" class="section" data-section="skills">
+          <h2 class="section-title"><span class="section-num">02</span> Skills</h2>
+          <p class="section-sub">skills.json — everything I currently work with.</p>
+
+          <div class="skills-json">
+            <div class="json-line"><span class="punc">{</span></div>
+
+            <div class="json-group">
+              <div class="json-line indent1"><span class="prop">"languages"</span><span class="punc">: [</span></div>
+              <div class="json-line indent2 tags"><span class="tag">JavaScript</span><span class="tag">Python</span></div>
+              <div class="json-line indent1"><span class="punc">],</span></div>
+
+              <div class="json-line indent1"><span class="prop">"web"</span><span class="punc">: [</span></div>
+              <div class="json-line indent2 tags"><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">Tailwind CSS</span><span class="tag tag-muted">Node.js — learning</span></div>
+              <div class="json-line indent1"><span class="punc">],</span></div>
+
+              <div class="json-line indent1"><span class="prop">"tools"</span><span class="punc">: [</span></div>
+              <div class="json-line indent2 tags"><span class="tag">Git</span><span class="tag">GitHub</span><span class="tag">VS Code</span><span class="tag">Figma</span><span class="tag">Webflow</span><span class="tag">Photoshop</span><span class="tag">Illustrator</span></div>
+              <div class="json-line indent1"><span class="punc">],</span></div>
+
+              <div class="json-line indent1"><span class="prop">"soft"</span><span class="punc">: [</span></div>
+              <div class="json-line indent2 tags"><span class="tag tag-alt">Teamwork</span><span class="tag tag-alt">Communication</span><span class="tag tag-alt">Problem-solving</span><span class="tag tag-alt">Fast learner</span><span class="tag tag-alt">Time management</span><span class="tag tag-alt">Adaptability</span><span class="tag tag-alt">Leadership</span><span class="tag tag-alt">Attention to detail</span></div>
+              <div class="json-line indent1"><span class="punc">]</span></div>
             </div>
 
-            <div class="about-grid">
-              <div class="about-card">
-                <span class="about-icon">🎓</span>
-                <h3>Learning by building</h3>
-                <p>
-                  Every project I ship is a real app with a backend, not just
-                  a static mockup — TaskFlow and CodeArena both run on
-                  Node.js/Express.
-                </p>
-              </div>
-              <div class="about-card">
-                <span class="about-icon">🤝</span>
-                <h3>Team-first</h3>
-                <p>
-                  I work inside a 4-person student team, splitting frontend,
-                  backend and coordination — and I use Git to keep it all in
-                  sync.
-                </p>
-              </div>
-              <div class="about-card">
-                <span class="about-icon">🎨</span>
-                <h3>Design-aware</h3>
-                <p>
-                  I turn Figma mockups into responsive interfaces myself, so
-                  what ships matches what was designed.
-                </p>
-              </div>
+            <div class="json-line"><span class="punc">}</span></div>
+          </div>
+        </section>
+
+        <!-- CONTACT -->
+        <section id="contact" class="section" data-section="contact">
+          <h2 class="section-title"><span class="section-num">03</span> Contact</h2>
+          <p class="section-sub">contact.md — let's talk about a summer internship.</p>
+
+          <div class="contact-info">
+            <a class="contact-row" href="mailto:akbad091@gmail.com">
+              <span class="contact-icon">✉</span>
+              <div><span class="contact-label">Email</span><span class="contact-value">akbad091@gmail.com</span></div>
+            </a>
+            <a class="contact-row" href="tel:+212654484489">
+              <span class="contact-icon">📞</span>
+              <div><span class="contact-label">Phone</span><span class="contact-value">+212 654 484 489</span></div>
+            </a>
+            <div class="contact-row">
+              <span class="contact-icon">📍</span>
+              <div><span class="contact-label">Location</span><span class="contact-value">Agadir, Morocco</span></div>
             </div>
-          </section>
+            <a class="contact-row" href="https://github.com/akbad091" target="_blank" rel="noopener">
+              <span class="contact-icon">🔗</span>
+              <div><span class="contact-label">GitHub</span><span class="contact-value">github.com/akbad091</span></div>
+            </a>
+          </div>
+        </section>
 
-          <!-- PROJECTS -->
-          <section id="projects" class="section" data-section="projects">
-            <h2 class="section-title">
-              <span class="section-num">01</span> Projects
-            </h2>
-            <p class="section-sub">
-              Two full-stack apps built this year — both Node.js/Express on
-              the backend, vanilla JS on the front.
-            </p>
+        <footer class="site-footer">
+          <p>Built by Hassan Akbad with HTML, CSS &amp; JavaScript.</p>
+        </footer>
 
-            <article class="project-card" id="omnifood-card">
-              <div class="project-head">
-                <span class="file-icon js lg">JS</span>
-                <div>
-                  <h3>Omnifood</h3>
-                  <p class="project-tagline">
-                    Responsive food-subscription landing page
-                  </p>
-                </div>
-                <span class="project-status">deployed</span>
-              </div>
-              <p class="project-desc">
-                A multi-section marketing landing page — hero, meals, pricing,
-                testimonials — built to practice responsive layout and
-                cross-browser CSS from a real design brief.
-              </p>
-              <ul class="project-features">
-                <li>
-                  Fully responsive, mobile-first layout across breakpoints
-                </li>
-                <li>
-                  Custom icon set and vendor-prefixed styles matched
-                  pixel-for-pixel to the brief
-                </li>
-              </ul>
-              <div class="chip-row">
-                <span class="chip">HTML5</span><span class="chip">CSS3</span><span class="chip">Sass/Less</span><span
-                  class="chip">Python</span>
-              </div>
-              <div class="project-links">
-                <a href="https://github.com/akbad091/Omnifood" target="_blank" rel="noopener" class="link-btn">Code on
-                  GitHub →</a>
-                <a href="https://akbad091.github.io/Omnifood/" target="_blank" rel="noopener" class="link-btn">Live demo
-                  →</a>
-              </div>
-            </article>
-
-            <article class="project-card" id="etutor-card">
-              <div class="project-head">
-                <span class="file-icon js lg">JS</span>
-                <div>
-                  <h3>E-Tutor</h3>
-                  <p class="project-tagline">E-learning platform UI</p>
-                </div>
-                <span class="project-status">deployed</span>
-              </div>
-              <p class="project-desc">
-                A four-page responsive e-learning site — home, about, course
-                categories, and contact — plus a dedicated gift-course flow.
-              </p>
-              <ul class="project-features">
-                <li>Four connected pages with a consistent design system</li>
-                <li>
-                  Page-to-page interactions handled with vanilla JavaScript
-                </li>
-              </ul>
-              <div class="chip-row">
-                <span class="chip">HTML5</span><span class="chip">CSS3</span><span class="chip">JavaScript</span>
-              </div>
-              <div class="project-links">
-                <a href="https://github.com/akbad091/E-tutor" target="_blank" rel="noopener" class="link-btn">Code on
-                  GitHub →</a>
-                <a href="https://akbad091.github.io/E-tutor/" target="_blank" rel="noopener" class="link-btn">Live demo
-                  →</a>
-              </div>
-            </article>
-
-            <article class="project-card" id="quizapp-card">
-              <div class="project-head">
-                <span class="file-icon js lg">JS</span>
-                <div>
-                  <h3>Quiz App</h3>
-                  <p class="project-tagline">Single-page vanilla JS quiz</p>
-                </div>
-                <span class="project-status">deployed</span>
-              </div>
-              <p class="project-desc">
-                A single-page quiz app with question flow, scoring logic and
-                an interactive UI — no backend, pure JavaScript.
-              </p>
-              <ul class="project-features">
-                <li>Dynamic question flow and score tracking</li>
-                <li>Built entirely with vanilla JavaScript, no frameworks</li>
-              </ul>
-              <div class="chip-row">
-                <span class="chip">HTML5</span><span class="chip">JavaScript</span>
-              </div>
-              <div class="project-links">
-                <a href="https://github.com/akbad091/Quiz_app" target="_blank" rel="noopener" class="link-btn">Code on
-                  GitHub →</a>
-                <a href="https://akbad091.github.io/Quiz_app/" target="_blank" rel="noopener" class="link-btn">Live demo
-                  →</a>
-              </div>
-            </article>
-
-            <article class="project-card" id="taskflow-card">
-              <div class="project-head">
-                <span class="file-icon js lg">JS</span>
-                <div>
-                  <h3>TaskFlow</h3>
-                  <p class="project-tagline">
-                    Task &amp; team management for student projects
-                  </p>
-                </div>
-                <span class="project-status">deployed</span>
-              </div>
-              <p class="project-desc">
-                A Kanban-style tool to organize tasks, assign teammates and
-                track project progress — built to manage my own team's
-                workflow. Started on a JSON file store, now migrating to
-                PostgreSQL for persistence.
-              </p>
-              <ul class="project-features">
-                <li>Kanban board with modals for task creation/editing</li>
-                <li>Team members panel with task assignment by name</li>
-                <li>Projects CRUD API with a Node.js/Express backend</li>
-              </ul>
-              <div class="chip-row">
-                <span class="chip">HTML</span><span class="chip">Tailwind CSS</span><span
-                  class="chip">JavaScript</span><span class="chip">Node.js</span><span class="chip">Figma</span>
-              </div>
-              <div class="project-links">
-                <a href="https://github.com/hfdkr/Task_Flow" target="_blank" rel="noopener" class="link-btn">Code on
-                  GitHub →</a>
-                <a href="https://task-flow-two-black.vercel.app" target="_blank" rel="noopener" class="link-btn">Live
-                  demo →</a>
-              </div>
-            </article>
-
-            <article class="project-card" id="codearena-card">
-              <div class="project-head">
-                <span class="file-icon js lg">JS</span>
-                <div>
-                  <h3>CodeArena</h3>
-                  <p class="project-tagline">
-                    Quiz platform to test coding knowledge
-                  </p>
-                </div>
-                <span class="project-status">in progress</span>
-              </div>
-              <p class="project-desc">
-                A quiz app covering HTML, CSS, JavaScript and Python, with
-                authentication and a live leaderboard that tracks personal
-                best scores per category and difficulty.
-              </p>
-              <ul class="project-features">
-                <li>
-                  Register / login / forgot-password flow with bcrypt + JWT
-                </li>
-                <li>
-                  Leaderboard with upsert logic by user, category and
-                  difficulty
-                </li>
-                <li>
-                  10 easy + 10 medium questions per category, JSON-backed
-                  database
-                </li>
-              </ul>
-              <div class="chip-row">
-                <span class="chip">HTML</span><span class="chip">CSS</span><span class="chip">JavaScript</span><span
-                  class="chip">Node.js</span><span class="chip">Figma</span>
-              </div>
-              <div class="project-links">
-                <a href="https://github.com/hfdkr/CODE-ARENA1" target="_blank" rel="noopener" class="link-btn">Code on
-                  GitHub →</a>
-                <span class="link-btn disabled" title="Add your live link once deployed">Live demo — coming soon</span>
-              </div>
-            </article>
-          </section>
-
-          <!-- SKILLS -->
-          <section id="skills" class="section" data-section="skills">
-            <h2 class="section-title">
-              <span class="section-num">02</span> Skills
-            </h2>
-            <p class="section-sub">
-              skills.json — everything I currently work with.
-            </p>
-
-            <div class="skills-json">
-              <div class="json-line"><span class="punc">{</span></div>
-
-              <div class="json-group">
-                <div class="json-line indent1">
-                  <span class="prop">"languages"</span><span class="punc">: [</span>
-                </div>
-                <div class="json-line indent2 tags">
-                  <span class="tag">JavaScript</span><span class="tag">Python</span>
-                </div>
-                <div class="json-line indent1">
-                  <span class="punc">],</span>
-                </div>
-
-                <div class="json-line indent1">
-                  <span class="prop">"web"</span><span class="punc">: [</span>
-                </div>
-                <div class="json-line indent2 tags">
-                  <span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">Tailwind CSS</span><span
-                    class="tag tag-muted">Node.js — learning</span>
-                </div>
-                <div class="json-line indent1">
-                  <span class="punc">],</span>
-                </div>
-
-                <div class="json-line indent1">
-                  <span class="prop">"tools"</span><span class="punc">: [</span>
-                </div>
-                <div class="json-line indent2 tags">
-                  <span class="tag">Git</span><span class="tag">GitHub</span><span class="tag">VS Code</span><span
-                    class="tag">Figma</span><span class="tag">Webflow</span><span class="tag">Photoshop</span><span
-                    class="tag">Illustrator</span>
-                </div>
-                <div class="json-line indent1">
-                  <span class="punc">],</span>
-                </div>
-
-                <div class="json-line indent1">
-                  <span class="prop">"soft"</span><span class="punc">: [</span>
-                </div>
-                <div class="json-line indent2 tags">
-                  <span class="tag tag-alt">Teamwork</span><span class="tag tag-alt">Communication</span><span
-                    class="tag tag-alt">Problem-solving</span><span class="tag tag-alt">Fast learner</span><span
-                    class="tag tag-alt">Time management</span><span class="tag tag-alt">Adaptability</span><span
-                    class="tag tag-alt">Leadership</span><span class="tag tag-alt">Attention to detail</span>
-                </div>
-                <div class="json-line indent1">
-                  <span class="punc">]</span>
-                </div>
-              </div>
-
-              <div class="json-line"><span class="punc">}</span></div>
-            </div>
-          </section>
-
-          <!-- CONTACT -->
-          <section id="contact" class="section" data-section="contact">
-            <h2 class="section-title">
-              <span class="section-num">03</span> Contact
-            </h2>
-            <p class="section-sub">
-              contact.md — let's talk about a summer internship.
-            </p>
-
-            <div class="contact-info">
-              <a class="contact-row" href="mailto:akbad091@gmail.com">
-                <span class="contact-icon">✉</span>
-                <div>
-                  <span class="contact-label">Email</span><span class="contact-value">akbad091@gmail.com</span>
-                </div>
-              </a>
-              <a class="contact-row" href="tel:+212654484489">
-                <span class="contact-icon">📞</span>
-                <div>
-                  <span class="contact-label">Phone</span><span class="contact-value">+212 654 484 489</span>
-                </div>
-              </a>
-              <div class="contact-row">
-                <span class="contact-icon">📍</span>
-                <div>
-                  <span class="contact-label">Location</span><span class="contact-value">Agadir, Morocco</span>
-                </div>
-              </div>
-              <a class="contact-row" href="https://github.com/akbad091" target="_blank" rel="noopener">
-                <span class="contact-icon">🔗</span>
-                <div>
-                  <span class="contact-label">GitHub</span><span class="contact-value">github.com/akbad091</span>
-                </div>
-              </a>
-            </div>
-          </section>
-
-          <footer class="site-footer">
-            <p>Built by Hassan Akbad with HTML, CSS &amp; JavaScript.</p>
-          </footer>
-        </main>
-      </div>
+      </main>
     </div>
-
-    <!-- Status bar -->
-    <footer class="statusbar">
-      <div class="statusbar-left">
-        <span class="status-item">⎇ main</span>
-        <span class="status-item status-ok">● no problems</span>
-      </div>
-      <div class="statusbar-right">
-        <span class="status-item">UTF-8</span>
-        <span class="status-item">JavaScript</span>
-        <span class="status-item" id="clock">--:--</span>
-      </div>
-    </footer>
   </div>
 
-  <script src="js/script.js"></script>
-</body>
+  <!-- Status bar -->
+  <footer class="statusbar">
+    <div class="statusbar-left">
+      <span class="status-item">⎇ main</span>
+      <span class="status-item status-ok">● no problems</span>
+    </div>
+    <div class="statusbar-right">
+      <span class="status-item">UTF-8</span>
+      <span class="status-item">JavaScript</span>
+      <span class="status-item" id="clock">--:--</span>
+    </div>
+  </footer>
+</div>
 
+<script src="js/script.js"></script>
+</body>
 </html>
