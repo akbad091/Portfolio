@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Hassan Akbad — Full-Stack Web Developer</title>
-<meta name="description" content="Hassan Akbad — Full-Stack Web Development student in Agadir, Morocco. Building responsive, interactive front ends with JavaScript and modern front-end tools.">
+<title id="pageTitle">Hassan Akbad — Full-Stack Web Developer</title>
+<meta name="description" id="pageDescription" content="Hassan Akbad — Full-Stack Web Development student in Agadir, Morocco. Building responsive, interactive front ends with JavaScript and modern front-end tools.">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>👨‍💻</text></svg>">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -21,6 +21,10 @@
       <span class="dot dot-red"></span><span class="dot dot-yellow"></span><span class="dot dot-green"></span>
     </div>
     <div class="titlebar-title">hassan-akbad — portfolio</div>
+    <div class="lang-switch" role="group" aria-label="Language / Langue">
+      <button type="button" class="lang-btn active" data-lang="en" aria-pressed="true">EN</button>
+      <button type="button" class="lang-btn" data-lang="fr" aria-pressed="false">FR</button>
+    </div>
     <button class="menu-toggle" id="menuToggle" aria-label="Toggle file explorer" aria-expanded="false">
       <span></span><span></span><span></span>
     </button>
@@ -30,7 +34,7 @@
 
     <!-- Sidebar / Explorer -->
     <nav class="sidebar" id="sidebar" aria-label="Section navigation">
-      <div class="sidebar-heading">Explorer</div>
+      <div class="sidebar-heading" data-i18n="nav.explorer">Explorer</div>
       <div class="tree-root">
         <div class="tree-folder">
           <span class="tree-caret">▾</span> hassan-akbad
@@ -104,14 +108,14 @@
         <!-- HERO / about.js -->
         <section id="about" class="section code-block" data-section="about">
           <div class="hero">
-            <p class="eyebrow"><span class="blink">●</span> available for summer internship — 2026</p>
+            <p class="eyebrow"><span class="blink">●</span> <span data-i18n="hero.eyebrow">available for summer internship — 2026</span></p>
             <h1 class="hero-name">Hassan Akbad<span class="cursor">_</span></h1>
             <p class="hero-role" id="typedRole"></p>
-            <p class="hero-desc">First-year <strong>Full-Stack Web Development</strong> student at eWA Digital School, Agadir — I turn Figma designs into responsive, interactive front ends with HTML, CSS and JavaScript, and collaborate with my team on the full-stack picture.</p>
+            <p class="hero-desc" data-i18n-html="hero.desc">First-year <strong>Full-Stack Web Development</strong> student at eWA Digital School, Agadir — I turn Figma designs into responsive, interactive front ends with HTML, CSS and JavaScript, and collaborate with my team on the full-stack picture.</p>
             <div class="hero-actions">
-              <a href="#contact" class="btn btn-primary" data-tab-link="contact">Get in touch</a>
-              <a href="#projects" class="btn btn-ghost" data-tab-link="omnifood">View projects</a>
-              <a href="assets/Hassan_Akbad_CV.pdf" class="btn btn-ghost" download>Download CV ↓</a>
+              <a href="#contact" class="btn btn-primary" data-tab-link="contact" data-i18n="hero.contactBtn">Get in touch</a>
+              <a href="#projects" class="btn btn-ghost" data-tab-link="omnifood" data-i18n="hero.projectsBtn">View projects</a>
+              <a href="assets/Hassan_Akbad_CV.pdf" class="btn btn-ghost" download data-i18n="hero.cvBtn" data-href-en="assets/Hassan_Akbad_CV.pdf" data-href-fr="assets/Hassan_Akbad_CV_FR.pdf">Download CV ↓</a>
             </div>
           </div>
 
@@ -119,13 +123,13 @@
             <div class="code-lines">
 <pre><code><span class="ln">1</span><span class="cm">// about.js</span>
 <span class="ln">2</span><span class="kw">const</span> <span class="var">hassan</span> = {
-<span class="ln">3</span>  <span class="prop">role</span>: <span class="str">"Full-Stack Web Dev Student"</span>,
+<span class="ln">3</span>  <span class="prop">role</span>: <span class="str">"<span data-i18n="code.role">Full-Stack Web Dev Student</span>"</span>,
 <span class="ln">4</span>  <span class="prop">school</span>: <span class="str">"eWA Digital School, Agadir"</span>,
 <span class="ln">5</span>  <span class="prop">cohort</span>: <span class="str">"2025 – 2027"</span>,
 <span class="ln">6</span>  <span class="prop">stack</span>: [<span class="str">"JavaScript"</span>, <span class="str">"HTML"</span>, <span class="str">"CSS"</span>, <span class="str">"Tailwind"</span>],
-<span class="ln">7</span>  <span class="prop">currentlyLearning</span>: <span class="str">"back-end basics"</span>,
-<span class="ln">8</span>  <span class="prop">languages</span>: [<span class="str">"Arabic"</span>, <span class="str">"English"</span>, <span class="str">"French"</span>],
-<span class="ln">9</span>  <span class="prop">lookingFor</span>: <span class="str">"Summer internship — Full-Stack / Web Dev"</span>,
+<span class="ln">7</span>  <span class="prop">currentlyLearning</span>: <span class="str">"<span data-i18n="code.learning">back-end basics</span>"</span>,
+<span class="ln">8</span>  <span class="prop">languages</span>: [<span class="str">"<span data-i18n="code.lang1">Arabic</span>"</span>, <span class="str">"<span data-i18n="code.lang2">English</span>"</span>, <span class="str">"<span data-i18n="code.lang3">French</span>"</span>],
+<span class="ln">9</span>  <span class="prop">lookingFor</span>: <span class="str">"<span data-i18n="code.lookingFor">Summer internship — Full-Stack / Web Dev</span>"</span>,
 <span class="ln">10</span>};
 <span class="ln">11</span>
 <span class="ln">12</span><span class="kw">export default</span> <span class="var">hassan</span>;</code></pre>
@@ -135,47 +139,47 @@
           <div class="about-grid">
             <div class="about-card">
               <span class="about-icon">🚀</span>
-              <h3>Shipped, not just built</h3>
-              <p>Five projects, three of them live right now — solo front-end builds on GitHub Pages, plus TaskFlow and CodeArena, full-stack team apps that pair my front end with a teammate's Node.js/Express backend.</p>
+              <h3 data-i18n="about.card1.title">Shipped, not just built</h3>
+              <p data-i18n="about.card1.desc">Five projects, three of them live right now — solo front-end builds on GitHub Pages, plus TaskFlow and CodeArena, full-stack team apps that pair my front end with a teammate's Node.js/Express backend.</p>
             </div>
             <div class="about-card">
               <span class="about-icon">🤝</span>
-              <h3>Team-first</h3>
-              <p>I work inside a 4-person student team — I own the front-end structure while teammates cover backend and coordination — and I use Git to keep it all in sync.</p>
+              <h3 data-i18n="about.card2.title">Team-first</h3>
+              <p data-i18n="about.card2.desc">I work inside a 4-person student team — I own the front-end structure while teammates cover backend and coordination — and I use Git to keep it all in sync.</p>
             </div>
             <div class="about-card">
               <span class="about-icon">🎨</span>
-              <h3>Design-aware</h3>
-              <p>I turn Figma mockups into responsive interfaces myself, so what ships matches what was designed.</p>
+              <h3 data-i18n="about.card3.title">Design-aware</h3>
+              <p data-i18n="about.card3.desc">I turn Figma mockups into responsive interfaces myself, so what ships matches what was designed.</p>
             </div>
           </div>
         </section>
 
         <!-- PROJECTS -->
         <section id="projects" class="section" data-section="projects">
-          <h2 class="section-title"><span class="section-num">01</span> Projects</h2>
-          <p class="section-sub">Five projects this year — solo front-end builds, plus two full-stack team apps with Node.js/Express backends.</p>
+          <h2 class="section-title"><span class="section-num">01</span> <span data-i18n="projects.title">Projects</span></h2>
+          <p class="section-sub" data-i18n="projects.sub">Five projects this year — solo front-end builds, plus two full-stack team apps with Node.js/Express backends.</p>
 
           <article class="project-card" id="omnifood-card">
             <div class="project-head">
               <span class="file-icon js lg">JS</span>
               <div>
                 <h3>Omnifood</h3>
-                <p class="project-tagline">Responsive food-subscription landing page</p>
+                <p class="project-tagline" data-i18n="omnifood.tagline">Responsive food-subscription landing page</p>
               </div>
-              <span class="project-status">deployed</span>
+              <span class="project-status" data-i18n="status.deployed">deployed</span>
             </div>
-            <p class="project-desc">A multi-section marketing landing page — hero, meals, pricing, testimonials — built to practice responsive layout and cross-browser CSS from a real design brief.</p>
+            <p class="project-desc" data-i18n="omnifood.desc">A multi-section marketing landing page — hero, meals, pricing, testimonials — built to practice responsive layout and cross-browser CSS from a real design brief.</p>
             <ul class="project-features">
-              <li>Fully responsive, mobile-first layout across breakpoints</li>
-              <li>Custom icon set and vendor-prefixed styles matched pixel-for-pixel to the brief</li>
+              <li data-i18n="omnifood.feat1">Fully responsive, mobile-first layout across breakpoints</li>
+              <li data-i18n="omnifood.feat2">Custom icon set and vendor-prefixed styles matched pixel-for-pixel to the brief</li>
             </ul>
             <div class="chip-row">
               <span class="chip">HTML5</span><span class="chip">CSS3</span><span class="chip">Sass/Less</span><span class="chip">Python</span>
             </div>
             <div class="project-links">
-              <a href="https://github.com/akbad091/Omnifood" target="_blank" rel="noopener" class="link-btn">Code on GitHub →</a>
-              <a href="https://akbad091.github.io/Omnifood/" target="_blank" rel="noopener" class="link-btn">Live demo →</a>
+              <a href="https://github.com/akbad091/Omnifood" target="_blank" rel="noopener" class="link-btn" data-i18n="link.code">Code on GitHub →</a>
+              <a href="https://akbad091.github.io/Omnifood/" target="_blank" rel="noopener" class="link-btn" data-i18n="link.demo">Live demo →</a>
             </div>
           </article>
 
@@ -184,21 +188,21 @@
               <span class="file-icon js lg">JS</span>
               <div>
                 <h3>E-Tutor</h3>
-                <p class="project-tagline">E-learning platform UI</p>
+                <p class="project-tagline" data-i18n="etutor.tagline">E-learning platform UI</p>
               </div>
-              <span class="project-status">deployed</span>
+              <span class="project-status" data-i18n="status.deployed">deployed</span>
             </div>
-            <p class="project-desc">A four-page responsive e-learning site — home, about, course categories, and contact — plus a dedicated gift-course flow.</p>
+            <p class="project-desc" data-i18n="etutor.desc">A four-page responsive e-learning site — home, about, course categories, and contact — plus a dedicated gift-course flow.</p>
             <ul class="project-features">
-              <li>Four connected pages with a consistent design system</li>
-              <li>Page-to-page interactions handled with vanilla JavaScript</li>
+              <li data-i18n="etutor.feat1">Four connected pages with a consistent design system</li>
+              <li data-i18n="etutor.feat2">Page-to-page interactions handled with vanilla JavaScript</li>
             </ul>
             <div class="chip-row">
               <span class="chip">HTML5</span><span class="chip">CSS3</span><span class="chip">JavaScript</span>
             </div>
             <div class="project-links">
-              <a href="https://github.com/akbad091/E-tutor" target="_blank" rel="noopener" class="link-btn">Code on GitHub →</a>
-              <a href="https://akbad091.github.io/E-tutor/" target="_blank" rel="noopener" class="link-btn">Live demo →</a>
+              <a href="https://github.com/akbad091/E-tutor" target="_blank" rel="noopener" class="link-btn" data-i18n="link.code">Code on GitHub →</a>
+              <a href="https://akbad091.github.io/E-tutor/" target="_blank" rel="noopener" class="link-btn" data-i18n="link.demo">Live demo →</a>
             </div>
           </article>
 
@@ -207,21 +211,21 @@
               <span class="file-icon js lg">JS</span>
               <div>
                 <h3>Quiz App</h3>
-                <p class="project-tagline">Single-page vanilla JS quiz</p>
+                <p class="project-tagline" data-i18n="quizapp.tagline">Single-page vanilla JS quiz</p>
               </div>
-              <span class="project-status">deployed</span>
+              <span class="project-status" data-i18n="status.deployed">deployed</span>
             </div>
-            <p class="project-desc">A single-page quiz app with question flow, scoring logic and an interactive UI — no backend, pure JavaScript.</p>
+            <p class="project-desc" data-i18n="quizapp.desc">A single-page quiz app with question flow, scoring logic and an interactive UI — no backend, pure JavaScript.</p>
             <ul class="project-features">
-              <li>Dynamic question flow and score tracking</li>
-              <li>Built entirely with vanilla JavaScript, no frameworks</li>
+              <li data-i18n="quizapp.feat1">Dynamic question flow and score tracking</li>
+              <li data-i18n="quizapp.feat2">Built entirely with vanilla JavaScript, no frameworks</li>
             </ul>
             <div class="chip-row">
               <span class="chip">HTML5</span><span class="chip">JavaScript</span>
             </div>
             <div class="project-links">
-              <a href="https://github.com/akbad091/Quiz_app" target="_blank" rel="noopener" class="link-btn">Code on GitHub →</a>
-              <a href="https://akbad091.github.io/Quiz_app/" target="_blank" rel="noopener" class="link-btn">Live demo →</a>
+              <a href="https://github.com/akbad091/Quiz_app" target="_blank" rel="noopener" class="link-btn" data-i18n="link.code">Code on GitHub →</a>
+              <a href="https://akbad091.github.io/Quiz_app/" target="_blank" rel="noopener" class="link-btn" data-i18n="link.demo">Live demo →</a>
             </div>
           </article>
 
@@ -230,22 +234,22 @@
               <span class="file-icon js lg">JS</span>
               <div>
                 <h3>TaskFlow</h3>
-                <p class="project-tagline">Task &amp; team management for student projects</p>
+                <p class="project-tagline" data-i18n="taskflow.tagline">Task &amp; team management for student projects</p>
               </div>
-              <span class="project-status">in progress</span>
+              <span class="project-status" data-i18n="status.inProgress">in progress</span>
             </div>
-            <p class="project-desc">A Kanban-style tool to organize tasks, assign teammates and track project progress — built to manage my own team's workflow. Started on a JSON file store, now migrating to PostgreSQL for persistence.</p>
+            <p class="project-desc" data-i18n="taskflow.desc">A Kanban-style tool to organize tasks, assign teammates and track project progress — built to manage my own team's workflow. Started on a JSON file store, now migrating to PostgreSQL for persistence.</p>
             <ul class="project-features">
-              <li>Kanban board with modals for task creation/editing</li>
-              <li>Team members panel with task assignment by name</li>
-              <li>Projects CRUD API built with a teammate on a Node.js/Express backend</li>
+              <li data-i18n="taskflow.feat1">Kanban board with modals for task creation/editing</li>
+              <li data-i18n="taskflow.feat2">Team members panel with task assignment by name</li>
+              <li data-i18n="taskflow.feat3">Projects CRUD API built with a teammate on a Node.js/Express backend</li>
             </ul>
             <div class="chip-row">
               <span class="chip">HTML</span><span class="chip">Tailwind CSS</span><span class="chip">JavaScript</span><span class="chip">Node.js</span><span class="chip">Figma</span>
             </div>
             <div class="project-links">
-              <a href="https://github.com/hfdkr/Task_Flow" target="_blank" rel="noopener" class="link-btn">Code on GitHub →</a>
-              <span class="link-btn disabled" title="Add your live link once deployed">Live demo — coming soon</span>
+              <a href="https://github.com/hfdkr/Task_Flow" target="_blank" rel="noopener" class="link-btn" data-i18n="link.code">Code on GitHub →</a>
+              <span class="link-btn disabled" title="Add your live link once deployed" data-i18n="link.comingSoon">Live demo — coming soon</span>
             </div>
           </article>
 
@@ -254,30 +258,30 @@
               <span class="file-icon js lg">JS</span>
               <div>
                 <h3>CodeArena</h3>
-                <p class="project-tagline">Quiz platform to test coding knowledge</p>
+                <p class="project-tagline" data-i18n="codearena.tagline">Quiz platform to test coding knowledge</p>
               </div>
-              <span class="project-status">in progress</span>
+              <span class="project-status" data-i18n="status.inProgress">in progress</span>
             </div>
-            <p class="project-desc">A quiz app covering HTML, CSS, JavaScript and Python, with authentication and a live leaderboard that tracks personal best scores per category and difficulty.</p>
+            <p class="project-desc" data-i18n="codearena.desc">A quiz app covering HTML, CSS, JavaScript and Python, with authentication and a live leaderboard that tracks personal best scores per category and difficulty.</p>
             <ul class="project-features">
-              <li>Register / login / forgot-password flow with bcrypt + JWT</li>
-              <li>Leaderboard with upsert logic by user, category and difficulty</li>
-              <li>10 easy + 10 medium questions per category, JSON-backed database</li>
+              <li data-i18n="codearena.feat1">Register / login / forgot-password flow with bcrypt + JWT</li>
+              <li data-i18n="codearena.feat2">Leaderboard with upsert logic by user, category and difficulty</li>
+              <li data-i18n="codearena.feat3">10 easy + 10 medium questions per category, JSON-backed database</li>
             </ul>
             <div class="chip-row">
               <span class="chip">HTML</span><span class="chip">CSS</span><span class="chip">JavaScript</span><span class="chip">Node.js</span><span class="chip">Figma</span>
             </div>
             <div class="project-links">
-              <a href="https://github.com/hfdkr/CODE-ARENA1" target="_blank" rel="noopener" class="link-btn">Code on GitHub →</a>
-              <span class="link-btn disabled" title="Add your live link once deployed">Live demo — coming soon</span>
+              <a href="https://github.com/hfdkr/CODE-ARENA1" target="_blank" rel="noopener" class="link-btn" data-i18n="link.code">Code on GitHub →</a>
+              <span class="link-btn disabled" title="Add your live link once deployed" data-i18n="link.comingSoon">Live demo — coming soon</span>
             </div>
           </article>
         </section>
 
         <!-- SKILLS -->
         <section id="skills" class="section" data-section="skills">
-          <h2 class="section-title"><span class="section-num">02</span> Skills</h2>
-          <p class="section-sub">skills.json — everything I currently work with.</p>
+          <h2 class="section-title"><span class="section-num">02</span> <span data-i18n="skills.title">Skills</span></h2>
+          <p class="section-sub" data-i18n="skills.sub">skills.json — everything I currently work with.</p>
 
           <div class="skills-json">
             <div class="json-line"><span class="punc">{</span></div>
@@ -296,7 +300,9 @@
               <div class="json-line indent1"><span class="punc">],</span></div>
 
               <div class="json-line indent1"><span class="prop">"soft"</span><span class="punc">: [</span></div>
-              <div class="json-line indent2 tags"><span class="tag tag-alt">Teamwork</span><span class="tag tag-alt">Communication</span><span class="tag tag-alt">Problem-solving</span><span class="tag tag-alt">Fast learner</span><span class="tag tag-alt">Time management</span><span class="tag tag-alt">Adaptability</span><span class="tag tag-alt">Leadership</span><span class="tag tag-alt">Attention to detail</span></div>
+              <div class="json-line indent2 tags">
+                <span class="tag tag-alt" data-i18n="soft.teamwork">Teamwork</span><span class="tag tag-alt" data-i18n="soft.communication">Communication</span><span class="tag tag-alt" data-i18n="soft.problemSolving">Problem-solving</span><span class="tag tag-alt" data-i18n="soft.fastLearner">Fast learner</span><span class="tag tag-alt" data-i18n="soft.timeManagement">Time management</span><span class="tag tag-alt" data-i18n="soft.adaptability">Adaptability</span><span class="tag tag-alt" data-i18n="soft.leadership">Leadership</span><span class="tag tag-alt" data-i18n="soft.attentionToDetail">Attention to detail</span>
+              </div>
               <div class="json-line indent1"><span class="punc">]</span></div>
             </div>
 
@@ -306,21 +312,21 @@
 
         <!-- CONTACT -->
         <section id="contact" class="section" data-section="contact">
-          <h2 class="section-title"><span class="section-num">03</span> Contact</h2>
-          <p class="section-sub">contact.md — let's talk about a summer internship.</p>
+          <h2 class="section-title"><span class="section-num">03</span> <span data-i18n="contact.title">Contact</span></h2>
+          <p class="section-sub" data-i18n="contact.sub">contact.md — let's talk about a summer internship.</p>
 
           <div class="contact-info">
             <a class="contact-row" href="mailto:akbad091@gmail.com">
               <span class="contact-icon">✉</span>
-              <div><span class="contact-label">Email</span><span class="contact-value">akbad091@gmail.com</span></div>
+              <div><span class="contact-label" data-i18n="contact.email">Email</span><span class="contact-value">akbad091@gmail.com</span></div>
             </a>
             <a class="contact-row" href="tel:+212654484489">
               <span class="contact-icon">📞</span>
-              <div><span class="contact-label">Phone</span><span class="contact-value">+212 654 484 489</span></div>
+              <div><span class="contact-label" data-i18n="contact.phone">Phone</span><span class="contact-value">+212 654 484 489</span></div>
             </a>
             <div class="contact-row">
               <span class="contact-icon">📍</span>
-              <div><span class="contact-label">Location</span><span class="contact-value">Agadir, Morocco</span></div>
+              <div><span class="contact-label" data-i18n="contact.location">Location</span><span class="contact-value" data-i18n="contact.locationValue">Agadir, Morocco</span></div>
             </div>
             <a class="contact-row" href="https://github.com/akbad091" target="_blank" rel="noopener">
               <span class="contact-icon">🔗</span>
@@ -334,7 +340,7 @@
         </section>
 
         <footer class="site-footer">
-          <p>Built by Hassan Akbad with HTML, CSS &amp; JavaScript.</p>
+          <p data-i18n="footer.text">Built by Hassan Akbad with HTML, CSS &amp; JavaScript.</p>
         </footer>
 
       </main>
@@ -345,7 +351,7 @@
   <footer class="statusbar">
     <div class="statusbar-left">
       <span class="status-item">⎇ main</span>
-      <span class="status-item status-ok">● no problems</span>
+      <span class="status-item status-ok" data-i18n="status.noProblems">● no problems</span>
     </div>
     <div class="statusbar-right">
       <span class="status-item">UTF-8</span>
